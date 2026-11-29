@@ -1,4 +1,4 @@
-import os
+import os # updateЫ
 import asyncio
 from aiogram import Bot, Dispatcher, F
 from aiogram.filters import Command
